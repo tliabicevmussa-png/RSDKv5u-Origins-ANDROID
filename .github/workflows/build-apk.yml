@@ -15,10 +15,10 @@ jobs:
       - name: Download Android dependencies (libogg & libtheora)
         run: |
           mkdir -p dependencies/android
-          curl -L https://xiph.org -o libogg.tar.gz
+          curl -fL https://xiph.org -o libogg.tar.gz
           tar -xzf libogg.tar.gz -C dependencies/android
           mv dependencies/android/libogg-1.3.5 dependencies/android/libogg
-          curl -L https://xiph.org -o libtheora.tar.gz
+          curl -fL https://xiph.org -o libtheora.tar.gz
           tar -xzf libtheora.tar.gz -C dependencies/android
           mv dependencies/android/libtheora-1.1.1 dependencies/android/libtheora
 
